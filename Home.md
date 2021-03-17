@@ -18,5 +18,5 @@ The following picture overview the deployment architecture of IginX. The deploym
 
 The following image depicts the major component framework of IginX. The design of IginX features a flexible data partitioning scheme, pluggable data distribution strategies and pluggable query processing policies.
 
-<img src="https://github.com/thulab/IginX/blob/main/docs/images/softwareArch.png" width = "230" height = "380" alt="IginX software architecture" align=center />
+<img src="https://github.com/thulab/IginX/blob/main/docs/images/softwareArch.png" width = "380" height = "380" alt="IginX software architecture" align=center />
 
