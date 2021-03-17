@@ -10,6 +10,13 @@ IginX is still at a premature phase, but you are highly encourage to try it and 
 
 ## The Deployment Architecture of IginX
 
-The following picture overview the deployment architecture of IginX.
+The following picture overview the deployment architecture of IginX. The deployment of an IginX-based distributed time series database typically consists of two layers plus a few metadata servers. The IginX layer manages and orchestrates the underlying TSDB layer, with metadata kept in the metadata servers. The coupling between layers and with each layer is loose, making the system highly flexible and easily scalable.
 
-![IginX deployment architecture](https://github.com/thulab/IginX/blob/main/docs/images/IginX_arch.png)
+<img src="https://github.com/thulab/IginX/blob/main/docs/images/IginX_arch.png" width = "380" height = "230" alt="IginX deployment architecture" align=center />
+
+## The Component Framework of IginX
+
+The following image depicts the major component framework of IginX. The design of IginX features a flexible data partitioning scheme, pluggable data distribution strategies and pluggable query processing policies.
+
+<img src="https://github.com/thulab/IginX/blob/main/docs/images/softwareArch.png" width = "230" height = "380" alt="IginX software architecture" align=center />
+
